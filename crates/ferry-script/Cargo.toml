@@ -13,7 +13,7 @@ homepage.workspace = true
 ferry-core.workspace = true
 # QuickJS (ADR-0044). Default features are only `std`; no loader, no
 # dynamic loading.
-rquickjs = "0.14"
+rquickjs = "0.15"
 serde.workspace = true
 serde_json.workspace = true
 
